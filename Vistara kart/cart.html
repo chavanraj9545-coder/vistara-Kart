@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart - VistaraKart</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-light">
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <div class="header-left">
+        <a href="index.html" class="header-logo">
+          <img src="logo-white.svg" alt="VistaraKart" />
+        </a>
+      </div>
+
+      <div class="header-right">
+        <a href="cart.html" class="cart-btn" aria-label="Cart">
+          <div class="cart-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span class="cart-count" id="header-cart-count">0</span>
+          </div>
+          <span class="cart-text">Cart</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CART SECTION ===== -->
+  <section class="cart-section">
+    <div class="container cart-container">
+      
+      <div class="cart-main">
+        <h1 class="cart-title">Shopping Cart</h1>
+        <div id="cart-items-container">
+          <!-- JS injects cart items here -->
+        </div>
+      </div>
+
+      <div class="cart-sidebar">
+        <div class="cart-summary-box">
+          <h3>Order Summary</h3>
+          <div class="summary-line">
+            <span>Items (<span id="summary-count">0</span>):</span>
+            <span id="summary-total-price">₹0</span>
+          </div>
+          <div class="summary-line">
+            <span>Delivery:</span>
+            <span class="text-green">FREE</span>
+          </div>
+          <hr>
+          <div class="summary-line total-line">
+            <span>Order Total:</span>
+            <span id="summary-final-price" class="text-amz-price">₹0</span>
+          </div>
+          <button class="btn-amz btn-cart w-100 mt-20" onclick="proceedToCheckout()">Proceed to Checkout</button>
+          
+          <div class="trust-badges mt-20">
+            <p>✓ Cash on Delivery Available</p>
+            <p>✓ 7-Day Replacement</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="logo-white.svg" alt="VistaraKart" />
+        <p>Premium quality smart home essentials.</p>
+      </div>
+      <div class="footer-links">
+        <h4>About</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="product.html">Shop Product</a></li>
+          <li><a href="about.html">About VistaraKart</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="policies.html">Privacy Policy</a></li>
+          <li><a href="policies.html">Shipping & Returns</a></li>
+          <li><a href="policies.html">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Support</h4>
+        <p>WhatsApp Support:<br/>
+          <a href="https://wa.me/919145106028?text=Hi%2C%20I%20need%20help" target="_blank" rel="noopener">+91 9145106028</a>
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 VistaraKart. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

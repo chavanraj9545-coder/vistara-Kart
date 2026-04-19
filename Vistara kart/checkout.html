@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - VistaraKart</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-light">
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <div class="header-left">
+        <a href="index.html" class="header-logo">
+          <img src="logo-white.svg" alt="VistaraKart" />
+        </a>
+      </div>
+      <div class="header-right">
+        <a href="cart.html" class="cart-btn" aria-label="Cart">
+          <div class="cart-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+            <span class="cart-count" id="header-cart-count">0</span>
+          </div>
+          <span class="cart-text">Cart</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== CHECKOUT SECTION ===== -->
+  <section class="checkout-section">
+    <div class="container checkout-container">
+      
+      <div class="checkout-main">
+        <h1 class="checkout-title">1. Shipping address</h1>
+        <form id="checkout-form" class="checkout-form" onsubmit="handleCheckoutSubmit(event)">
+          
+          <div class="form-group">
+            <label for="fullName">Full name</label>
+            <input type="text" id="fullName" required placeholder="First and Last Name">
+          </div>
+          
+          <div class="form-group">
+            <label for="mobileNumber">Mobile number</label>
+            <input type="tel" id="mobileNumber" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
+          </div>
+          
+          <div class="form-group">
+            <label for="pincode">Pincode</label>
+            <input type="text" id="pincode" required placeholder="6 digits [0-9] PIN code" pattern="[0-9]{6}">
+          </div>
+          
+          <div class="form-group">
+            <label for="address">Flat, House no., Building, Company, Apartment</label>
+            <input type="text" id="address" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="area">Area, Street, Sector, Village</label>
+            <input type="text" id="area" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="landmark">Landmark (Optional)</label>
+            <input type="text" id="landmark" placeholder="E.g. near apollo hospital">
+          </div>
+
+          <h1 class="checkout-title mt-40">2. Payment Method</h1>
+          <div class="payment-method-box">
+            <div class="radio-wrap">
+              <input type="radio" id="cod" name="payment" value="COD" checked>
+              <label for="cod">
+                <strong>Cash on Delivery (COD) / Pay on Delivery</strong>
+                <p>Pay easily at your doorstep.</p>
+              </label>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div class="checkout-sidebar">
+        <div class="cart-summary-box">
+          <button type="submit" form="checkout-form" class="btn-amz btn-buy w-100 mb-15">Place Your Order</button>
+          <p class="terms-text" style="text-align: center; font-size: 0.8rem; margin-bottom: 20px;">
+            By placing your order, you agree to VistaraKart's <a href="policies.html">privacy notice</a> and <a href="policies.html">conditions of use</a>.
+          </p>
+          
+          <h3 style="border-top: 1px solid #D5D9D9; padding-top: 15px; margin-top: 15px;">Order Summary</h3>
+          <div class="summary-line">
+            <span>Items (<span id="chk-count">0</span>):</span>
+            <span id="chk-items-total">₹0</span>
+          </div>
+          <div class="summary-line">
+            <span>Delivery:</span>
+            <span class="text-green">FREE</span>
+          </div>
+          <hr>
+          <div class="summary-line total-line">
+            <span style="color: var(--amz-price);">Order Total:</span>
+            <span id="chk-final-price" class="text-amz-price">₹0</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <img src="logo-white.svg" alt="VistaraKart" />
+        <p>Premium quality smart home essentials.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 VistaraKart. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
